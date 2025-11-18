@@ -1,0 +1,4 @@
+This report provides an analytical overview of a medical insurance of customers across various U.S.  regions. The objective of the analysis was to understand how demographic and behavioral factors such as age, BMI, smoking status, and region influence insurance charges. Using an interactive dashboard, insights were generated to support data-driven decision making for pricing, customer segmentation, and risk assessment. 
+More than 52% of customers have high BMI, and smokers, though fewer in number, generate almost the same total charges as the larger non_smoker group highlighting smoking and obesity as major cost drivers.
+
+Overall, the analysis shows that age, BMI, and smoking strongly impact insurance charges. These insights help insurers identify high-risk groups, adjust pricing strategies, and develop targeted health interventions.
